@@ -1,0 +1,7 @@
+[project]
+name = "mcbooster"
+version = "1.0.0"
+description = "Otimizador para Minecraft Bedrock: cache, fotos repetidas e opcoes graficas"
+requires-python = ">=3.10"
+[project.scripts]
+mcbooster = "mcbooster.cli:main"
